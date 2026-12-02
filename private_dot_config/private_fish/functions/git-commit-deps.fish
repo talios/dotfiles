@@ -1,11 +1,16 @@
 function git-commit-deps
+    argparse allow-dirty -- $argv
+    or return 1
+
     if test -f pom.deps
         if test -f release.properties
             echo "Found release.properties, aborting..."
         else
-            if not ensure-develop-current
-                echo "ensure-develop-current failed, aborting..." >&2
-                return 1
+            if not set -q _flag_allow_dirty
+                if not ensure-develop-current
+                    echo "ensure-develop-current failed, aborting..." >&2
+                    return 1
+                end
             end
             mvn-resolve-locked
             git clean -fd

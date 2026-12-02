@@ -14,7 +14,7 @@ rex.action{
 
 -- >>> leaf >>>
 -- Managed by `leaf rex install`; `leaf rex uninstall` removes it.
--- plugin: 574a512c29e0d37d
+-- plugin: 8468371fdc7c964f
 dofile("/Users/amrk/.config/rex/plugins/leaf/init.lua").setup({ bin = { "/opt/homebrew/bin/leaf" } })
 -- open: idle classic
 -- <<< leaf <<<

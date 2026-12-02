@@ -46,7 +46,7 @@
   "theme": {
     "mode": "dark",
     "light": "Alabaster BG High Contrast",
-    "dark": "Zedokai (Filter Spectrum)",
+    "dark": "Proof Dark",
   },
   "terminal": {
     "dock": "right",

@@ -13,3 +13,15 @@ theme = "rose-pine"
 
 [profiles.matrix.hiddenBar]
 enabled = true
+
+[profiles.nocturne]
+
+[profiles.nocturne.hiddenBar]
+enabled = true
+
+[profiles.wayline]
+
+[profiles.wayline.workspaceBar]
+fullWidth = false
+reserveLayoutSpace = true
+windowLevel = "status"

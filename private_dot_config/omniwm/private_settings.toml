@@ -111,7 +111,7 @@ workspaceSwipeFingerCount = 3
 
 [hiddenBar]
 enabled = false
-hiddenBundleIDs = []
+hiddenBundleIDs = ["io.capacities.app", "com.mimestream.Mimestream", "cc.ffitch.shottr", "com.timeframeapp", "com.unsplash.Wallpapers"]
 rehideIntervalSeconds = 5.0
 
 [island]
