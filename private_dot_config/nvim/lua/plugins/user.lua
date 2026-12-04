@@ -59,6 +59,23 @@ return {
   },
 
   {
+  "alibi85/blade-runner.nvim",
+  lazy = false,
+  priority = 1000,
+  opts = {
+    rainbow_brackets = true, -- Tree-sitter bracket colors
+    sql_strings = true,      -- bold SQL keywords inside strings
+    transparent = false,     -- keep false if using Ghostty bloom shader (#141A28 check)
+    terminal_colors = true,  -- set vim.g.terminal_color_0..15
+    on_highlights = nil,     -- function(highlights, palette) end
+  },
+  config = function(_, opts)
+    require("blade-runner").setup(opts)
+    vim.cmd.colorscheme("blade-runner")
+  end,
+},
+
+  {
     "windwp/nvim-autopairs",
     config = function(plugin, opts)
       require "astronvim.plugins.configs.nvim-autopairs"(plugin, opts) -- include the default astronvim config that calls the setup call
