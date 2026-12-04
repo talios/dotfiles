@@ -1,5 +1,5 @@
 {
-  "numStartups": 627,
+  "numStartups": 628,
   "installMethod": "native",
   "autoUpdates": false,
   "tipsHistory": {
@@ -12,7 +12,7 @@
     "prompt-queue": 63,
     "enter-to-steer-in-relatime": 611,
     "todo-list": 150,
-    "install-github-app": 618,
+    "install-github-app": 628,
     "install-slack-app": 623,
     "drag-and-drop-images": 619,
     "paste-images-mac": 619,
@@ -52,7 +52,7 @@
     "c4e-remote-sessions": 127,
     "c4e-ultrareview": 139,
     "subagent-fanout-nudge": 145,
-    "default-permission-mode-config": 618,
+    "default-permission-mode-config": 628,
     "focus-view": 620,
     "you-should-know-plugin": 243,
     "loop-command-nudge": 337,
@@ -60,7 +60,7 @@
     "effort-step-keys": 625,
     "ultrareview-awareness": 523
   },
-  "promptQueueUseCount": 556,
+  "promptQueueUseCount": 559,
   "btwUseCount": 2,
   "cachedFeatureFlags": {
     "bot_protected_tengu_compressed_zephyr": true,
@@ -660,6 +660,7 @@
     "tengu_eager_lobster": false,
     "tengu_eager_pillow": true,
     "tengu_eager_raccoon": true,
+    "tengu_eager_stroustrup": true,
     "tengu_eager_thimble": false,
     "tengu_ebbing_tide": false,
     "tengu_effervescent_fountain": "off",
@@ -2853,6 +2854,7 @@
     "tengu_eager_lobster": false,
     "tengu_eager_pillow": true,
     "tengu_eager_raccoon": true,
+    "tengu_eager_stroustrup": true,
     "tengu_eager_thimble": false,
     "tengu_ebbing_tide": false,
     "tengu_effervescent_fountain": "off",
@@ -10789,6 +10791,18 @@
         }
       },
       "lastSessionId": "3e3478f5-093a-49b6-866b-23eafe8d0319"
+    },
+    "/Users/amrk/.config/chezmoi": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": false,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "lastGracefulShutdown": false,
+      "lastVersionBase": "2.1.336"
     }
   },
   "deepLinkTerminal": "Ghostty",
@@ -11140,7 +11154,7 @@
   },
   "warmResumeHintShown": true,
   "autoPermissionsNotificationCount": 1,
-  "cachedGrowthBookFeaturesAt": 1796357628117,
+  "cachedGrowthBookFeaturesAt": 1796358612508,
   "pluginUsage": {
     "rust-analyzer-lsp@claude-plugins-official": {
       "usageCount": 0,
@@ -11153,9 +11167,9 @@
       "lastUsedNumStartups": 46
     },
     "security-guidance@claude-plugins-official": {
-      "usageCount": 7587,
-      "lastUsedAt": 1796357722938,
-      "lastUsedNumStartups": 627
+      "usageCount": 7598,
+      "lastUsedAt": 1796359033094,
+      "lastUsedNumStartups": 628
     },
     "jdtls-lsp@claude-plugins-official": {
       "usageCount": 4285,
@@ -11238,9 +11252,9 @@
       "lastUsedNumStartups": 573
     },
     "tokendoctor@tokendoctor": {
-      "usageCount": 108,
-      "lastUsedAt": 1796357628796,
-      "lastUsedNumStartups": 627
+      "usageCount": 109,
+      "lastUsedAt": 1796358613028,
+      "lastUsedNumStartups": 628
     },
     "cc-plugin-promos@builtin": {
       "usageCount": 0,
@@ -11289,7 +11303,7 @@
     "todo-list": 6,
     "prompt-queue": 3,
     "permissions": 55,
-    "install-github-app": 55,
+    "install-github-app": 56,
     "voice-mode": 45,
     "image-paste": 29,
     "memory-command": 39,
@@ -11327,7 +11341,7 @@
     "c4e-remote-sessions": 1,
     "c4e-ultrareview": 1,
     "subagent-fanout-nudge": 1,
-    "default-permission-mode-config": 46,
+    "default-permission-mode-config": 47,
     "focus-view": 32,
     "you-should-know-plugin": 3,
     "shift-enter-setup": 1,
@@ -11409,12 +11423,12 @@
       "numStartups": 618
     },
     "config": {
-      "tipId": "workflow-size-prompting-ambient",
-      "numStartups": 623
+      "tipId": "default-permission-mode-config",
+      "numStartups": 628
     },
     "install-github-app": {
       "tipId": "install-github-app",
-      "numStartups": 618
+      "numStartups": 628
     },
     "statusline": {
       "tipId": "status-line",
@@ -11493,7 +11507,7 @@
   ],
   "cachedChromeExtensionInstalled": true,
   "fable51OrgPickMoveDone": true,
-  "cachedFeatureFlagsAt": 1796357628117,
+  "cachedFeatureFlagsAt": 1796358612508,
   "oauthAccount": {
     "accountUuid": "d6b73899-19c0-4435-8a8b-c7a87b2f820a",
     "emailAddress": "mark.derricutt@smxemail.com",
@@ -11517,6 +11531,25 @@
     "userRateLimitTier": "default_raven"
   },
   "clientDataCacheSlots": {
+    "bi1-8351168da4f72af5": {
+      "data": {
+        "cedar_lagoon": {
+          "claude-fable": true,
+          "claude-mythos": true
+        },
+        "tengu_luminous_whistle": true,
+        "heather_vale": {
+          "claude-haiku-5-5": 128000,
+          "claude-haiku-5-5[1m]": 128000
+        },
+        "per_turn_effort": true,
+        "cedar_basin": "2027-08-31"
+      },
+      "at": 1796358801025,
+      "entrypoint": "cli",
+      "model": "claude-haiku-5-5",
+      "org": "9aa58a62-0a42-4c7a-a92f-bee46ec60f99"
+    },
     "bi1-8be55fa613ef0abc": {
       "data": {
         "cedar_lagoon": {
