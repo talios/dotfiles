@@ -23,5 +23,21 @@ if not pcall(require, "lazy") then
   vim.cmd.quit()
 end
 
+-- add pom.deps LSP
+
+vim.filetype.add({
+  filename = { ["pom.deps"] = "rangeresolver" },
+  extension = { deps = "rangeresolver" },
+})
+
+vim.lsp.config("rangeresolver", {
+  cmd = { "rangeresolver-lsp -Djavax.net.ssl.trustStore=$HOME/.local/share/java/truststore.p12 -Djavax.net.ssl.trustStoreType=PKCS12 -Djavax.net.ssl.trustStorePassword=changeit" },
+  filetypes = { "rangeresolver" },
+  root_markers = { "pom.deps", "pom.xml", ".git" },
+  init_options = { checkResolution = true },
+})
+
+vim.lsp.enable("rangeresolver")
+
 require "lazy_setup"
 require "polish"
