@@ -1,5 +1,5 @@
 return {
-    profile = "wayline",
+    profile = "lake",
     profiles = {
         default = {
             hiddenBar = {
@@ -23,6 +23,14 @@ return {
                 fullWidth = false,
                 reserveLayoutSpace = true,
                 windowLevel = "status",
+            },
+        },
+        lake = {
+            workspaceBar = {
+                position = "belowMenuBar",
+                windowLevel = "popup",
+                reserveLayoutSpace = true,
+                fullWidthNotchMode = "splitAroundNotch",
             },
         },
     },
