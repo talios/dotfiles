@@ -92,7 +92,7 @@ function daily-routine
 
   daily_task_label "Syncing Java Trust Stores"
   daily_task java-truststore-sync
-   
+
   daily_task_label "Cleaning syncthing log"
   daily_task rm /opt/homebrew/var/log/syncthing.log
 
@@ -169,7 +169,7 @@ function daily-routine
   # daily_task "cargo install --git https://github.com/jj-vcs/jj.git --bin jj jj-cli"
   daily_task cd /Users/amrk/IdeaProjects/upstream/jj
   daily_task jj git fetch
-  #daily_task  jj git fetch --remote rockboynton   
+  #daily_task  jj git fetch --remote rockboynton
   #daily_task jj new main graph-line-colors@rockboynton
   #daily_task jj new main
   daily_task cargo install --path cli --force --locked
@@ -432,3 +432,6 @@ fish_add_path ~/.sdkman/candidates/mcs/current/bin
 fish_add_path ~/.sdkman/candidates/mvnd/current/bin
 fish_add_path ~/.sdkman/candidates/sbt/current/bin
 fish_add_path "/Applications/Sublime Text.app/Contents/SharedSupport/bin"
+
+/Users/amrk/.local/bin/tallyhohours --since -30d
+#fastfetch
