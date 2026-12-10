@@ -1,0 +1,11 @@
+{
+  "provider": "magnitude",
+  "custom_providers": {
+    "magnitude": {
+      "api_key": "magnitude-local",
+      "url": "http://127.0.0.1:10100/inference/v1",
+      "protocol": "openai",
+      "model": "hf:ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF/Qwen3.8-27B-GSQ-RCO-IQ2_S.gguf"
+    }
+  }
+}
