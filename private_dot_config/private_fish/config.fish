@@ -28,3 +28,7 @@ export PATH="$PATH:/Users/amrk/.radicle/bin"
 # >>> minimal >>>
 if test -f "/Users/amrk/.local/share/minimal/shell-init/fish.fish"; source "/Users/amrk/.local/share/minimal/shell-init/fish.fish"; end
 # <<< minimal <<<
+
+# >>> Magnitude CLI PATH >>>
+fish_add_path --path --move --prepend "$HOME/.magnitude/bin"
+# <<< Magnitude CLI PATH <<<

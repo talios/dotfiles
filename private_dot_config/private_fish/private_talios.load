@@ -417,6 +417,12 @@ fish_add_path /nix/var/nix/profiles/default/bin
 # Jbang Trust Store
 set -Ux JBANG_JAVA_OPTIONS "-Djavax.net.ssl.trustStore=$HOME/.local/share/java/truststore.p12 -Djavax.net.ssl.trustStoreType=PKCS12 -Djavax.net.ssl.trustStorePassword=changeit"
 
+# Ant Trust Store
+set -Ux ANT_OPTS "-Djavax.net.ssl.trustStore=$HOME/.local/share/java/truststore.p12 -Djavax.net.ssl.trustStoreType=PKCS12 -Djavax.net.ssl.trustStorePassword=changeit"
+
+# Open Code Review
+set -Ux OCR_LLM_TIMEOUT 0
+
 # SDKMan Support
 fish_add_path /opt/homebrew/opt/gnu-getopt/bin
 fish_add_path /opt/homebrew/opt/postgresql@17/bin
@@ -428,6 +434,7 @@ fish_add_path ~/.sdkman/candidates/java/current/bin
 fish_add_path ~/.sdkman/candidates/jbang/current/bin
 fish_add_path ~/.sdkman/candidates/jreleaser/current/bin
 fish_add_path ~/.sdkman/candidates/maven/current/bin
+fish_add_path ~/.sdkman/candidates/ant/current/bin
 fish_add_path ~/.sdkman/candidates/mcs/current/bin
 fish_add_path ~/.sdkman/candidates/mvnd/current/bin
 fish_add_path ~/.sdkman/candidates/sbt/current/bin
