@@ -17,7 +17,7 @@ process the changes with:
 
     mvn clean org.openrewrite.maven:rewrite-maven-plugin:runNoFork spotless:apply clean install
 
-This will apply any recommended rewrites/optimizations from the OpenRewrite project.
+This will apply any recommended rewrites/optimizations from the OpenRewrite project. OpenRewrite requires to be run under Java 26 currently.
 
 # Manual Formatting Preferences
 

@@ -420,8 +420,11 @@ set -Ux JBANG_JAVA_OPTIONS "-Djavax.net.ssl.trustStore=$HOME/.local/share/java/t
 # Ant Trust Store
 set -Ux ANT_OPTS "-Djavax.net.ssl.trustStore=$HOME/.local/share/java/truststore.p12 -Djavax.net.ssl.trustStoreType=PKCS12 -Djavax.net.ssl.trustStorePassword=changeit"
 
+# JVM-wide Trust Store (bld and anything else that doesn't read MAVEN_OPTS/ANT_OPTS)
+set -Ux JAVA_TOOL_OPTIONS "-Djavax.net.ssl.trustStore=$HOME/.local/share/java/truststore.p12 -Djavax.net.ssl.trustStoreType=PKCS12 -Djavax.net.ssl.trustStorePassword=changeit"
+
 # Open Code Review
-set -Ux OCR_LLM_TIMEOUT 0
+set -Ux OCR_LLM_TIMEOUT 3600
 
 # SDKMan Support
 fish_add_path /opt/homebrew/opt/gnu-getopt/bin
